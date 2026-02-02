@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advocacia</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo"><a href="#">ADVOCACIA</a></div>
+
+        <ul class="nav-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+
+        <div class="menu-icon">☰</div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Advocacia Especializada</h1>
+            <p>Soluções jurídicas com ética, responsabilidade e eficiência.</p>
+            <a href="#contato" class="cta-btn">Entre em Contato</a>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre container">
+        <h2>Sobre o Profissional</h2>
+        <p class="texto">
+            Com uma carreira consolidada desde os primeiros passos na área jurídica, 
+            o advogado Anderson Vieira traz para o seu escritório não apenas a formação 
+            acadêmica, mas uma vasta experiência prática adquirida ao longo de anos.
+        </p>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2>Áreas de Atuação</h2>
+
+            <ul class="servicos-lista">
+                <li>
+                    <h3>Direito Civil</h3>
+                    <p>Atuação em conflitos, contratos, responsabilidades e mediações.</p>
+                </li>
+                <li>
+                    <h3>Direito Penal</h3>
+                    <p>Defesa técnica e acompanhamento completo do processo.</p>
+                </li>
+                <li>
+                    <h3>Direito Trabalhista</h3>
+                    <p>Representação de empregados e empregadores.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p>Utilize um dos canais abaixo para falar diretamente com o advogado.</p>
+
+            <div class="contato-box">
+
+                <div class="contato-item">
+                    <h3>WhatsApp</h3>
+                    <p><strong>Anderson Vieira</strong></p>
+                    <p>(11) 97084-8137</p>
+                    <a href="#" class="btn-contato">Abrir WhatsApp</a>
+                </div>
+
+                <div class="contato-item">
+                    <h3>Telegram</h3>
+                    <p>@usuarioDoAdvogado</p>
+                    <a href="#" class="btn-contato">Abrir Telegram</a>
+                </div>
+
+                <div class="contato-item">
+                    <h3>E-mail</h3>
+                    <p>emailadvogado@exemplo.com</p>
+                    <a href="mailto:emailadvogado@exemplo.com" class="btn-contato">Enviar E-mail</a>
+                </div>
+
+                <div class="contato-item">
+                    <h3>Endereço</h3>
+                    <p>Rua Exemplo, 123 – Bairro – Cidade/Estado</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2025 Advocacia – Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
